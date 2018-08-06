@@ -8,9 +8,9 @@ In the `user_local_data_directory` specified in getdata_setup.xml should be popu
 - `id`
 
 `id` should include all information that is needed to identify the scenario. This id is also to be saved into the    
-<head>
-     <id>...</id>
-</head>
+`<head>`
+     `<id>...</id>`
+`</head>`
 element of the parameters XML file.
 
 Some id-s can be uploaded to the `server_private_address` and/or `server_public_address` locations.
