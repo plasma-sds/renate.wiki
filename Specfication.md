@@ -5,3 +5,4 @@ Independent deployability of packages requires a fixed specification of interfac
 IMAS and other interface packages should always offer to save the data translated to the environment-independent internal data structures to some local location. This we will call "device module".
 In the `user_local_data_directory` specified in getdata_setup.xml should be populated with the same data structure as the `server_private_address` and `server_public_address` locations device _data directories:
 - device_name
+-- diagnostic_name
