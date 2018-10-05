@@ -14,6 +14,7 @@ my_beamlet.solve_numerically()
 from observation.observation import Obs1d
 
 my_obs = Obs1d(beamlet=my_beamlet, data_path=path_relative_to_data_directory/filename_of_test_xml, beam_current=1e-3)
+
 my_obs.calculate_light_profile()
 
 
