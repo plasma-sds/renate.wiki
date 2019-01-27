@@ -8,3 +8,6 @@ The underlying naming convention to be followed is PEP8 (https://www.python.org/
   * modules: noun, first letter is lowercase
   * variables: noun, first letter is lowercase
 * KISS = keep it simple, stupid
+* Editing
+  * We use PyCharm from JetBrains
+  * Line width 120 chars: File > Settings > Editor > Code Style > Python > Hard wrap at
