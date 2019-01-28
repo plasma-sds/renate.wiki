@@ -1,6 +1,6 @@
 This page contains the rules of coding.
 
-The underlying naming convention to be followed is PEP8 (https://www.python.org/dev/peps/pep-0008/), as it was designed for python and is enforced by pythonic infrastructures such as pyCharm. Conventions that deviate from the before mentioned should be discussed. 
+The underlying naming convention to be followed is PEP8 (https://www.python.org/dev/peps/pep-0008/), as it was designed for python and is enforced by pythonic infrastructures such as PyCharm from JetBrains. Conventions that deviate from the before mentioned should be discussed. 
 
 * Naming
   * classes: noun, first letter is uppercase > class MyClass
@@ -9,5 +9,4 @@ The underlying naming convention to be followed is PEP8 (https://www.python.org/
   * variables: noun, first letter is lowercase
 * KISS = keep it simple, stupid
 * Editing
-  * We use PyCharm from JetBrains
-  * Line width 120 chars: File > Settings > Editor > Code Style > Python > Hard wrap at
+  * Line width 120 chars (In PyCharm: File > Settings > Editor > Code Style > Python > Hard wrap at)
