@@ -1,10 +1,12 @@
+# Use Python Console
+
 ### Running RENATE-OD starts with the creation of a beamlet instance and the calculation of the population evolution along the beamlet:
 
-from crm_solver.beamlet import Beamlet
+`from crm_solver.beamlet import Beamlet`
 
-b = Beamlet(data_path)
+`b = Beamlet(data_path)`
 
-b.solve_numerically()
+`b.solve_numerically()`
 
 * data_path = path relative to 'data' directory/filename of the test xml
 * eg. on development branch: data_path='beamlet/test0001.xml'
