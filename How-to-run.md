@@ -7,7 +7,8 @@ b = Beamlet(data_path)
 b.solve_numerically()
 
 * data_path = path relative to 'data' directory/filename of the test xml
-* example for development branch: data_path='beamlet/test0001.xml'
+* eg. on development branch: data_path='beamlet/test0001.xml'
+* eg. on adding_impurity branch: data_path='beamlet/testimp0001.xml'
 
 ### The calculated profile and parameters can be written into a new HDF5 and a new xml files into your output/beamlet directory.
 
