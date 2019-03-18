@@ -1,4 +1,4 @@
-Use Python Console.
+...from Python Console.
 
 ### Running RENATE-OD starts with the creation of a beamlet instance and the calculation of the population evolution along the beamlet:
 
