@@ -31,7 +31,7 @@ p.plot_all_profiles()
 
 * eg. param_path='/output/beamlet/beamlet_test.xml'
 
-### Under development
+### /Under development
 #### After creating your beamlet instance, you can run the observation module:
 
 from observation.observation import Obs1d
@@ -40,7 +40,7 @@ my_obs = Obs1d(beamlet=my_beamlet, data_path=path_relative_to_data_directory/fil
 
 my_obs.calculate_light_profile()
 
-### Under development
+### Under development/
 
 
 
