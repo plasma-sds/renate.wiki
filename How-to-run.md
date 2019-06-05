@@ -10,15 +10,20 @@ Calling sequence of Beamlet object is as follows:
 
 The code support only a numerical solver for the moment. `param`, `profiles` and `components` dataframes are complementary to the path location of beamlet input. Quick run example:
 
-`b = Beamlet(data_path)`
+`b = Beamlet(data_path='Insert your path')` or `b = Beamlet()` for the default scenario.
 
-`b.solve_numerically()`
+The code builds a CRM from the profiles and components and automatically computes the relative electron population distributions along the neutral beamlet.  
 
 * data_path = path relative to 'data' directory/filename of the test xml
 * eg. on development branch: data_path='beamlet/test0001.xml'
 * eg. on adding-impurity branch: data_path='beamlet/testimp0001.xml'
 * eg. on master branch: data_path='beamlet/testmaster0001.xml'
 
+Functions to compute various features along the beamlet:
+
+* Linear emission density along the beamlet. Currently supports only default transition for given atomic physics. `b.compute_linear_emission_density()`
+* Total beam attenuation along the beamlet. `b.compute_linear_density_attenuation()`
+* Relative population evolution. `b.compute_relative_populations(reference_level='level 0')`
 
 ### The calculated profile and parameters can be written into a new HDF5 and a new xml files into your output/beamlet directory.
 
