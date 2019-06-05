@@ -3,7 +3,6 @@
 ### Running RENATE-OD starts with the creation of a beamlet instance and the calculation of the population evolution along the beamlet:
 
 `from crm_solver.beamlet import Beamlet`
-
 `b = Beamlet(data_path)`
 
 `b.solve_numerically()`
