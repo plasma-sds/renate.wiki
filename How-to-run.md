@@ -4,6 +4,12 @@
 
 `from crm_solver.beamlet import Beamlet`
 
+Calling sequence of Beamlet object is as follows:
+
+`Beamlet(param=None, profiles=None, components=None, solver='numerical', data_path="beamlet/testimp0001.xml")`
+
+The code support only a numerical solver for the moment. `param`, `profiles` and `components` dataframes are complementary to the path location of beamlet input. Quick run example:
+
 `b = Beamlet(data_path)`
 
 `b.solve_numerically()`
