@@ -4,7 +4,7 @@
 
 `from crm_solver.beamlet import Beamlet`
 
-'b = Beamlet(data_path)`
+`b = Beamlet(data_path)`
 
 `b.solve_numerically()`
 
