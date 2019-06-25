@@ -94,8 +94,10 @@ module load Raysect/0.5.5-intel-2018a-Python-3.6.4
  
 ## Run
 `pip install lxml, h5py --user`
-*go to directory `cherab_core/demos/`
-*run a demo file eg. `plasmas/beam_into_slab.py`
+
+* go to directory `cherab_core/demos/`
+
+* run a demo file eg. `plasmas/beam_into_slab.py`
 
 
 
