@@ -68,11 +68,11 @@ Functions to compute various features along the beamlet:
 # RENATE-OD + CHERAB on IMAS
 ## Install
 ### Make an environment script containing this:
-module purge
-module load IMAS/3.23.0-4.0.3
-module load Python/3.6.4-intel-2018a
-module load Cython/0.28.6-intel-2018a-Python-3.6.4
-module load Raysect/0.5.5-intel-2018a-Python-3.6.4
+`module purge`
+`module load IMAS/3.23.0-4.0.3`
+`module load Python/3.6.4-intel-2018a`
+`module load Cython/0.28.6-intel-2018a-Python-3.6.4`
+`module load Raysect/0.5.5-intel-2018a-Python-3.6.4`
 
 ### Install each cherab modules one by one in develop mode
 #### It is recommended to install them on the same directory level.
