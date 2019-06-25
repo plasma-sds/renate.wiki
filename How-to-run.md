@@ -98,7 +98,7 @@ Functions to compute various features along the beamlet:
 `python setup.py develop --user`
  
 ## Run
-`pip install lxml, h5py --user`
+`pip install lxml, h5py --user` (or any other python package which is missing if you run a demo.)
 
 * go to directory `cherab_core/demos/`
 
