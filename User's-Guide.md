@@ -86,34 +86,51 @@ CHERAB core:
 
 `git clone https://github.com/cherab/core.git cherab_core`
 
+`cd cherab_core`
+
 `git checkout development`
 
 `python setup.py develop --user`
+
+`cd ..`
 
 OPEN-ADAS:
 
 `git clone https://github.com/cherab/openadas.git`
 
+`cd openadas`
+
 `git checkout development`
 
 `python setup.py develop --user`
+
+`cd ..`
 
 CHERAB-ITER:
 
 `git clone https://carrm@git.iter.org/scm/diag/cherab-iter.git`
 
+`cd cherab-iter`
+
 `python setup.py develop --user`
+
+`cd ..`
 
 RENATE-OD:
   
 `git clone https://github.com/gergopokol/renate-od.git`
 
+`cd renate-od`
+
 `git checkout cherab-integration`
 
 `python setup.py develop --user`
  
-## Run
+Install further required libraries:
+
 `pip install lxml, h5py --user` (or any other python package which is missing if you run a demo.)
+
+## Run
 
 * go to directory `cherab_core/demos/`
 
