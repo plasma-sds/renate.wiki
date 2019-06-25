@@ -1,9 +1,9 @@
-#Standalone
-##Install
+# Standalone
+## Install
 
 git checkout https://github.com/gergopokol/renate-od.git
 
-##Run
+## Run
 ...from Python Console.
 
 ### Running RENATE-OD starts with the creation of a beamlet instance and the calculation of the population evolution along the beamlet:
@@ -63,8 +63,8 @@ Functions to compute various features along the beamlet:
 
 ### Under development/
 
-#RENATE-OD + CHERAB on IMAS
-##Install
+# RENATE-OD + CHERAB on IMAS
+## Install
 1) Make an environment script containing this:
 
 module purge
@@ -85,10 +85,8 @@ module load Raysect/0.5.5-intel-2018a-Python-3.6.4
 
   > git clone https://carrm@git.iter.org/scm/diag/cherab-iter.git
   > python setup.py develop --user
-
-
  
-##Run
+## Run
 `pip install lxml, h5py --user`
 *go to directory `cherab_core/demos/`
 *run a demo file eg. `plasmas/beam_into_slab.py`
