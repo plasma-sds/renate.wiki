@@ -1,7 +1,8 @@
 # Standalone
 ## Install
 
-git checkout https://github.com/gergopokol/renate-od.git
+git clone https://github.com/gergopokol/renate-od.git
+git checkout master
 
 ## Run
 ...from Python Console.
