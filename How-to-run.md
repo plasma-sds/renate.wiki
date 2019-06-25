@@ -82,12 +82,15 @@ Functions to compute various features along the beamlet:
 ### Install each cherab modules one by one in develop mode
 #### It is recommended to install them on the same directory level.
 
+CHERAB core:
+
 `git clone https://github.com/cherab/core.git cherab_core`
 
 `git checkout development`
 
 `python setup.py develop --user`
 
+OPEN-ADAS
 
 `git clone https://github.com/cherab/openadas.git<https://github.com/cherab/core.git>`
 
@@ -95,11 +98,13 @@ Functions to compute various features along the beamlet:
 
 `python setup.py develop --user`
 
+CHERAB-ITER
 
 `git clone https://carrm@git.iter.org/scm/diag/cherab-iter.git`
 
 `python setup.py develop --user`
 
+RENATE-OD
   
 `git clone https://github.com/gergopokol/renate-od.git`
 
