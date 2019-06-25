@@ -90,21 +90,21 @@ CHERAB core:
 
 `python setup.py develop --user`
 
-OPEN-ADAS
+OPEN-ADAS:
 
-`git clone https://github.com/cherab/openadas.git<https://github.com/cherab/core.git>`
+`git clone https://github.com/cherab/openadas.git`
 
 `git checkout development`
 
 `python setup.py develop --user`
 
-CHERAB-ITER
+CHERAB-ITER:
 
 `git clone https://carrm@git.iter.org/scm/diag/cherab-iter.git`
 
 `python setup.py develop --user`
 
-RENATE-OD
+RENATE-OD:
   
 `git clone https://github.com/gergopokol/renate-od.git`
 
