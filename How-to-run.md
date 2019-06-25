@@ -1,8 +1,9 @@
 # Standalone
 ## Install
 
-git clone https://github.com/gergopokol/renate-od.git
-git checkout master
+`git clone https://github.com/gergopokol/renate-od.git`
+`git checkout master`
+or any other branch
 
 ## Run
 ...from Python Console.
@@ -66,26 +67,30 @@ Functions to compute various features along the beamlet:
 
 # RENATE-OD + CHERAB on IMAS
 ## Install
-1) Make an environment script containing this:
-
+### Make an environment script containing this:
 module purge
 module load IMAS/3.23.0-4.0.3
 module load Python/3.6.4-intel-2018a
 module load Cython/0.28.6-intel-2018a-Python-3.6.4
 module load Raysect/0.5.5-intel-2018a-Python-3.6.4
 
-2) Install each cherab module one by one in develop mode:
+### Install each cherab modules one by one in develop mode
+#### It is recommended to install them on the same directory level.
 
-  > git clone https://github.com/cherab/core.git cherab_core
-  > git checkout development
-  > python setup.py develop --user
+`git clone https://github.com/cherab/core.git cherab_core`
+`git checkout development`
+`python setup.py develop --user`
 
-  > git clone https://github.com/cherab/openadas.git<https://github.com/cherab/core.git>
-  > git checkout development
-  > python setup.py develop --user
+`git clone https://github.com/cherab/openadas.git<https://github.com/cherab/core.git>`
+`git checkout development`
+`python setup.py develop --user`
 
-  > git clone https://carrm@git.iter.org/scm/diag/cherab-iter.git
-  > python setup.py develop --user
+`git clone https://carrm@git.iter.org/scm/diag/cherab-iter.git`
+`python setup.py develop --user`
+  
+`git clone https://github.com/gergopokol/renate-od.git`
+`git checkout cherab-integration`
+`python setup.py develop --user`
  
 ## Run
 `pip install lxml, h5py --user`
