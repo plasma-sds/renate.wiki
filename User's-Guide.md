@@ -68,7 +68,7 @@ Functions to compute various features along the beamlet:
 
 # RENATE-OD + CHERAB on IMAS
 ## Install
-### Make an environment script containing this:
+### Set up modules (can do with a setup script)
 `module purge`
 
 `module load IMAS/3.23.0-4.0.3`
@@ -82,7 +82,7 @@ Functions to compute various features along the beamlet:
 ### Install each cherab modules one by one in develop mode
 #### It is recommended to install them on the same directory level.
 
-CHERAB core:
+CHERAB core
 
 `git clone https://github.com/cherab/core.git cherab_core`
 
@@ -94,7 +94,7 @@ CHERAB core:
 
 `cd ..`
 
-OPEN-ADAS:
+OPEN-ADAS
 
 `git clone https://github.com/cherab/openadas.git`
 
@@ -106,7 +106,7 @@ OPEN-ADAS:
 
 `cd ..`
 
-CHERAB-ITER:
+CHERAB-ITER
 
 `git clone https://carrm@git.iter.org/scm/diag/cherab-iter.git`
 
@@ -116,7 +116,7 @@ CHERAB-ITER:
 
 `cd ..`
 
-RENATE-OD:
+RENATE-OD
   
 `git clone https://github.com/gergopokol/renate-od.git`
 
@@ -126,7 +126,7 @@ RENATE-OD:
 
 `python setup.py develop --user`
  
-Install further required libraries:
+### Install further required libraries
 
 `pip install lxml, h5py --user` (or any other python package which is missing if you run a demo.)
 
