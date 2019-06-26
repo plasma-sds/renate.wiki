@@ -2,7 +2,6 @@
 ## Install
 
 `git clone https://github.com/gergopokol/renate-od.git`
-
 `git checkout master`
 or any other branch
 
@@ -37,9 +36,7 @@ Functions to compute various features along the beamlet:
 ### The calculated profile and parameters can be written into a new HDF5 and a new xml files into your output/beamlet directory.
 
 `from utility.writedata import WriteData`
-
 `w = WriteData()`
-
 `w.write_beamlet_profiles(b.param, b.profiles, subdir)`
 
 * default subdir = 'output/beamlet/'
@@ -48,9 +45,7 @@ Functions to compute various features along the beamlet:
 ### Visualization of data from your pre-created result file:
 
 `from visualization.profiles import Profiles`
-
 `p = Profiles(param_path)`
-
 `p.plot_all_profiles()`
 
 * eg. param_path='/output/beamlet/beamlet_test.xml'
@@ -59,9 +54,7 @@ Functions to compute various features along the beamlet:
 #### After creating your beamlet instance, you can run the observation module:
 
 `from observation.observation import Obs1d`
-
 `my_obs = Obs1d(beamlet=my_beamlet, data_path=path_relative_to_data_directory/filename_of_test_xml, beam_current=1e-3)`
-
 `my_obs.calculate_light_profile()`
 
 ### Under development/
@@ -70,13 +63,9 @@ Functions to compute various features along the beamlet:
 ## Install
 ### Set up modules (can do with a setup script)
 `module purge`
-
 `module load IMAS/3.23.0-4.0.3`
-
 `module load Python/3.6.4-intel-2018a`
-
 `module load Cython/0.28.6-intel-2018a-Python-3.6.4`
-
 `module load Raysect/0.5.5-intel-2018a-Python-3.6.4`
 
 ### Install each cherab modules one by one in develop mode
@@ -85,45 +74,31 @@ Functions to compute various features along the beamlet:
 CHERAB core
 
 `git clone https://github.com/cherab/core.git cherab_core`
-
 `cd cherab_core`
-
 `git checkout development`
-
 `python setup.py develop --user`
-
 `cd ..`
 
 OPEN-ADAS
 
 `git clone https://github.com/cherab/openadas.git`
-
 `cd openadas`
-
 `git checkout development`
-
 `python setup.py develop --user`
-
 `cd ..`
 
 CHERAB-ITER
 
 `git clone https://carrm@git.iter.org/scm/diag/cherab-iter.git`
-
 `cd cherab-iter`
-
 `python setup.py develop --user`
-
 `cd ..`
 
 RENATE-OD
   
 `git clone https://github.com/gergopokol/renate-od.git`
-
 `cd renate-od`
-
 `git checkout cherab-integration`
-
 `python setup.py develop --user`
  
 ### Install further required libraries
@@ -133,7 +108,6 @@ RENATE-OD
 ## Run
 
 * go to directory `cherab_core/demos/`
-
 * run a demo file eg. `plasmas/beam_into_slab.py`
 
 
