@@ -47,9 +47,9 @@ Functions to compute various features along the beamlet:
 
 ### Visualization of data from your pre-created result file:
 
-`from visualization.profiles import Profiles`
+`from visualization.profiles import BeamletProfiles`
 
-`p = Profiles(param_path)`
+`p = BeamletProfiles(param_path)`
 
 `p.plot_all_profiles()`
 
