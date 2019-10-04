@@ -15,11 +15,15 @@ or any other branch
 
 Calling sequence of Beamlet object is as follows:
 
-`Beamlet(param=None, profiles=None, components=None, solver='numerical', data_path="beamlet/testimp0001.xml")`
+`b = Beamlet()` for the default test scenario.
+
+For the general case:
+
+`b = Beamlet(param=None, profiles=None, components=None, solver='numerical', data_path="beamlet/testimp0001.xml")`
 
 The code support only a numerical solver for the moment. `param`, `profiles` and `components` dataframes are complementary to the path location of beamlet input. Quick run example:
 
-`b = Beamlet(data_path='Insert your path')` or `b = Beamlet()` for the default scenario.
+`b = Beamlet(data_path='Insert your path')`.
 
 The code builds a CRM from the profiles and components and automatically computes the relative electron population distributions along the neutral beamlet.  
 
@@ -34,7 +38,7 @@ Functions to compute various features along the beamlet:
 * Total beam attenuation along the beamlet. `b.compute_linear_density_attenuation()`
 * Relative population evolution. `b.compute_relative_populations(reference_level='level 0')`
 
-### The calculated profile and parameters can be written into a new HDF5 and a new xml files into your output/beamlet directory.
+### The calculated profile and parameters can be written into a new HDF5 and a new XML files into your output/beamlet directory.
 
 `from utility.writedata import WriteData`
 
@@ -42,7 +46,7 @@ Functions to compute various features along the beamlet:
 
 `w.write_beamlet_profiles(b.param, b.profiles, subdir)`
 
-* default subdir = 'output/beamlet/'
+* subdir = 'output/beamlet/' by default, if not given explicitly: `w.write_beamlet_profiles(b.param, b.profiles)`
 * the file path is printed: eg. 'Beamlet profile data written to file: output/beamlet/beamlet_test'
 
 ### Visualization of data from your pre-created result file:
@@ -53,7 +57,7 @@ Functions to compute various features along the beamlet:
 
 `p.plot_all_profiles()`
 
-* param_path='/output/beamlet/beamlet_test.xml' by default, if not given explicitly.
+* param_path='/output/beamlet/beamlet_test.xml' by default, if not given explicitly: `p = BeamletProfiles(param_path)`.
 
 ### /Under development
 #### After creating your beamlet instance, you can run the observation module:
