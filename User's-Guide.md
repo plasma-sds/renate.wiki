@@ -53,7 +53,7 @@ Functions to compute various features along the beamlet:
 
 `p.plot_all_profiles()`
 
-* eg. param_path='/output/beamlet/beamlet_test.xml'
+* param_path='/output/beamlet/beamlet_test.xml' by default, if not given explicitly.
 
 ### /Under development
 #### After creating your beamlet instance, you can run the observation module:
