@@ -46,8 +46,8 @@ Functions to compute various features along the beamlet:
 
 `w.write_beamlet_profiles(b, subdir)`
 
-* subdir = '' by default, so it is better to give the path to an existing output data folder
-* the file path is printed: eg. 'Beamlet profile data written to file: output/beamlet/beamlet_test.xml'
+* subdir = '' by default
+* the file path is printed: eg. 'Beamlet profile data written to file: data/beamlet_test.h5'
 
 ### Visualization of data from your pre-created result file:
 
