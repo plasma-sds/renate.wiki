@@ -1,7 +1,7 @@
 # Standalone
 ## Install
 
-`git clone https://github.com/gergopokol/renate-od.git`
+`git clone https://github.com/plasma-sds/renate.git`
 
 `git checkout master`
 or any other branch
