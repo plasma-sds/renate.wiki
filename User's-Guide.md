@@ -44,7 +44,7 @@ Functions to compute various features along the beamlet:
 
 `w = WriteData()`
 
-`w.write_beamlet_profiles(b.param, b.profiles, subdir)`
+`w.write_beamlet_profiles(b, subdir)`
 
 * subdir = '' by default, so it is better to give the path to an existing output data folder
 * the file path is printed: eg. 'Beamlet profile data written to file: output/beamlet/beamlet_test.xml'
